@@ -1,0 +1,161 @@
+.top-nav{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:15px 25px;
+    background:linear-gradient(180deg,#6a5af9,#8d65ff);
+    color:white;
+}
+
+.Date{
+    padding:15px 25px;
+    background:linear-gradient(180deg,#6a5af9,#8d65ff);
+    border-bottom:1px solid #ddd;
+    border-radius:0px;
+}
+
+.Date button{
+    margin:5px;
+    border-radius:10px;
+    background:#6a5af9;
+    justify-content:center;
+    align-items:center;
+}
+.explore{
+    display:flex;
+    padding:15px 25px;
+    background:linear-gradient(180deg,#6a5af9,#8d65ff);
+    color:white;
+    align-items:left;
+    justify-content:left;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+    width:280px;
+    min-height:calc(100vh - 200px);
+    background:linear-gradient(180deg,#6a5af9,#8d65ff);
+    padding:25px;
+    color:white;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+.nav{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.nav-options{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px;
+    border-radius:10px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.nav-options:hover{
+    background:rgba(255,255,255,.2);
+}
+
+.nav-options i{
+    font-size:18px;
+}
+
+.nav-options a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+}
+
+/* ===========================
+   GOAL BOX
+=========================== */
+
+.scheduler-box{
+    margin-top:35px;
+}
+
+.box{
+    background:white;
+    color:#333;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.box h4{
+    margin-bottom:12px;
+}
+
+.box p{
+    margin-bottom:20px;
+}
+
+.box button{
+    width:100%;
+    border-radius:10px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer{
+    margin-top:40px;
+    padding:20px;
+    text-align:center;
+    background-color:rgb(106, 110, 219);
+}
+.footer-content{
+    margin-top:40px;
+    color:rgb(100, 93, 100);
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+
+.footer p{
+    margin-bottom:10px;
+}
+
+.footer a{
+    color:rgb(12, 12, 11);
+    margin-right:15px;
+    font-size:20px;
+    transition:.3s;
+    align-items: center;
+}
+
+.footer a:hover{
+    color:black;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:100%;
+        min-height:auto;
+    }
+
+    .Date{
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    .Date button{
+        margin-bottom:8px;
+    }
+}
